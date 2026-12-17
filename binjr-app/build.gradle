@@ -23,6 +23,7 @@ dependencies {
     implementation project(':binjr-adapter-jvmgc')
     implementation project(':binjr-adapter-logs')
     implementation project(':binjr-adapter-netdata')
+    implementation project(':binjr-adapter-iotdb')
     implementation project(':binjr-adapter-rrd4j')
     implementation project(':binjr-adapter-text')
 

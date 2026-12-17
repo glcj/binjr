@@ -328,6 +328,9 @@ tasks.register('copyAppLibs', Copy) {
     from project(":binjr-adapter-netdata").configurations.runtimeClasspath {
         exclude "javafx-*.jar"
     }
+    from project(":binjr-adapter-iotdb").configurations.runtimeClasspath {
+        exclude "javafx-*.jar"
+    }
 //    from project(":binjr-adapter-text").configurations.runtimeClasspath {
 //        exclude "javafx-*.jar"
 //    }
@@ -346,6 +349,7 @@ tasks.register('copyPluginLibs', Copy) {
     from project(":binjr-adapter-jvmgc").jar
     from project(":binjr-adapter-rrd4j").jar
     from project(":binjr-adapter-netdata").jar
+    from project(":binjr-adapter-iotdb").jar
 //    from project(":binjr-adapter-text").jar
     from project(":binjr-adapter-logs").jar
 }
@@ -376,6 +380,9 @@ tasks.register('copyJpackageInputLibs', Copy) {
     from project(":binjr-adapter-netdata").configurations.runtimeClasspath {
         exclude "javafx-*.jar"
     }
+    from project(":binjr-adapter-iotdb").configurations.runtimeClasspath {
+        exclude "javafx-*.jar"
+    }
 //    from project(":binjr-adapter-text").configurations.runtimeClasspath {
 //        exclude "javafx-*.jar"
 //    }
@@ -390,6 +397,7 @@ tasks.register('copyJpackageInputLibs', Copy) {
 //    from project(":binjr-adapter-json").jar
     from project(":binjr-adapter-rrd4j").jar
     from project(":binjr-adapter-netdata").jar
+    from project(":binjr-adapter-iotdb").jar
 //    from project(":binjr-adapter-text").jar
     from project(":binjr-adapter-logs").jar
 }
